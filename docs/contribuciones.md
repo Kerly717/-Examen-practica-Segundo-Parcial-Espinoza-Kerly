@@ -16,8 +16,6 @@
 ## 2. Distribución de responsabilidades
 
 El proyecto SIGAC-UTA se presenta de manera individual.
-Kerly Espinoza es responsable de la revisión, integración,
-validación y presentación de los seis módulos del sistema.
 
 | Módulo | Responsabilidad | Responsable |
 |---|---|---|
@@ -47,18 +45,17 @@ El historial de commits permite verificar los cambios
 realizados durante la revisión, integración y validación
 del proyecto.
 
-| N.º | Contribución | Responsable | SHA del commit |
-|---|---|---|---|
-| 01 | Configuración inicial del repositorio | Kerly Espinoza | Pendiente |
-| 02 | Gestión de estudiantes | Kerly Espinoza | Pendiente |
-| 03 | Atención e historial de operaciones | Kerly Espinoza | Pendiente |
-| 04 | Organización académica y ABB | Kerly Espinoza | Pendiente |
-| 05 | Red de laboratorios y conectividad | Kerly Espinoza | Pendiente |
-| 06 | Recomendaciones de contactos | Kerly Espinoza | Pendiente |
-| 07 | Integración y presentación del menú | Kerly Espinoza | Pendiente |
-| 08 | Validación y pruebas funcionales | Kerly Espinoza | Pendiente |
-| 09 | Documentación técnica | Kerly Espinoza | Pendiente |
-| 10 | Incorporación de evidencias | Kerly Espinoza | Pendiente |
+| N.º | Contribución | Responsable | 
+| 01 | Configuración inicial del repositorio | Kerly Espinoza | 
+| 02 | Gestión de estudiantes | Kerly Espinoza | 
+| 03 | Atención e historial de operaciones | Kerly Espinoza | 
+| 04 | Organización académica y ABB | Kerly Espinoza | 
+| 05 | Red de laboratorios y conectividad | Kerly Espinoza |
+| 06 | Recomendaciones de contactos | Kerly Espinoza | 
+| 07 | Integración y presentación del menú | Kerly Espinoza | 
+| 08 | Validación y pruebas funcionales | Kerly Espinoza | 
+| 09 | Documentación técnica | Kerly Espinoza | 
+| 10 | Incorporación de evidencias | Kerly Espinoza | 
 
 ## 5. Participación individual
 
