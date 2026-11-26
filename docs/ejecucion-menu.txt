@@ -1,0 +1,2475 @@
+Menú principal
+Entradas (cada bloque termina con ENTER):
+0
+
+Salida:
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+CRUD
+Entradas (cada bloque termina con ENTER):
+1
+90
+Temporal
+Software
+
+3
+90
+Editado
+Software
+
+2
+90
+
+4
+90
+
+2
+90
+
+0
+
+Salida:
+1
+90
+Temporal
+Software
+
+3
+90
+Editado
+Software
+
+2
+90
+
+4
+90
+
+2
+90
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 1
+============================================================
+Matricula: Nombre: Carrera: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 3
+============================================================
+Matricula: Nombre: Carrera: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 2
+============================================================
+Matricula: Secuencial: 90 - Editado (Software); comparaciones: 8
+ABB: 90 - Editado (Software); comparaciones: 4
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 4
+============================================================
+Matricula: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 2
+============================================================
+Matricula: Secuencial: null; comparaciones: 7
+ABB: null; comparaciones: 3
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Comparación de búsqueda
+Entradas (cada bloque termina con ENTER):
+2
+80
+
+0
+
+Salida:
+2
+80
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 2
+============================================================
+Matricula: Secuencial: 80 - Estudiante 80 (Telecomunicaciones); comparaciones: 7
+ABB: 80 - Estudiante 80 (Telecomunicaciones); comparaciones: 3
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Cola FIFO
+Entradas (cada bloque termina con ENTER):
+6
+50
+PC1
+
+6
+70
+PC2
+
+6
+20
+PC3
+
+7
+
+7
+
+7
+
+0
+
+Salida:
+6
+50
+PC1
+
+6
+70
+PC2
+
+6
+20
+PC3
+
+7
+
+7
+
+7
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 6
+============================================================
+Matricula: Equipo: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 6
+============================================================
+Matricula: Equipo: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 6
+============================================================
+Matricula: Equipo: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 7
+============================================================
+50 -> PC1
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 7
+============================================================
+70 -> PC2
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 7
+============================================================
+20 -> PC3
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Pila LIFO
+Entradas (cada bloque termina con ENTER):
+4
+30
+
+1
+90
+Temporal
+Software
+
+8
+
+8
+
+8
+
+0
+
+Salida:
+4
+30
+
+1
+90
+Temporal
+Software
+
+8
+
+8
+
+8
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 4
+============================================================
+Matricula: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 1
+============================================================
+Matricula: Nombre: Carrera: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 8
+============================================================
+Operación deshecha: Registro de 90
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 8
+============================================================
+Operación deshecha: Eliminación de 30
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 8
+============================================================
+[ERROR] No hay operaciones para deshacer
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Jerarquía académica
+Entradas (cada bloque termina con ENTER):
+9
+
+0
+
+Salida:
+9
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 9
+============================================================
+Universidad Tecnica de Ambato
+  FISEI
+    Software
+      50 - Estudiante 50 (Software)
+      30 - Estudiante 30 (Software)
+      20 - Estudiante 20 (Software)
+      40 - Estudiante 40 (Software)
+    Telecomunicaciones
+      70 - Estudiante 70 (Telecomunicaciones)
+      60 - Estudiante 60 (Telecomunicaciones)
+      80 - Estudiante 80 (Telecomunicaciones)
+
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Recorridos ABB
+Entradas (cada bloque termina con ENTER):
+10
+
+0
+
+Salida:
+10
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 10
+============================================================
+pre: [50, 30, 20, 40, 70, 60, 80]
+in: [20, 30, 40, 50, 60, 70, 80]
+pos: [20, 40, 30, 60, 80, 70, 50]
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Eliminar matrícula 30
+Entradas (cada bloque termina con ENTER):
+4
+30
+
+10
+
+0
+
+Salida:
+4
+30
+
+10
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 4
+============================================================
+Matricula: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 10
+============================================================
+pre: [50, 40, 20, 70, 60, 80]
+in: [20, 40, 50, 60, 70, 80]
+pos: [20, 40, 60, 80, 70, 50]
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+BFS desde PC1
+Entradas (cada bloque termina con ENTER):
+15
+PC1
+
+0
+
+Salida:
+15
+PC1
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 15
+============================================================
+Inicio: BFS: [PC1, SW1, PC3, SRV1, PC2]
+DFS: [PC1, SW1, SRV1, PC2, PC3]
+No alcanzables: [PC4]
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+DFS desde PC1
+Entradas (cada bloque termina con ENTER):
+15
+PC1
+
+0
+
+Salida:
+15
+PC1
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 15
+============================================================
+Inicio: BFS: [PC1, SW1, PC3, SRV1, PC2]
+DFS: [PC1, SW1, SRV1, PC2, PC3]
+No alcanzables: [PC4]
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Conectividad
+Entradas (cada bloque termina con ENTER):
+15
+PC1
+
+13
+SW1
+SRV1
+
+15
+PC1
+
+0
+
+Salida:
+15
+PC1
+
+13
+SW1
+SRV1
+
+15
+PC1
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 15
+============================================================
+Inicio: BFS: [PC1, SW1, PC3, SRV1, PC2]
+DFS: [PC1, SW1, SRV1, PC2, PC3]
+No alcanzables: [PC4]
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 13
+============================================================
+Origen: Destino: [OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 15
+============================================================
+Inicio: BFS: [PC1, SW1, PC3]
+DFS: [PC1, SW1, PC3]
+No alcanzables: [SRV1, PC2, PC4]
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Recomendaciones
+Entradas (cada bloque termina con ENTER):
+19
+Ana
+
+0
+
+Salida:
+19
+Ana
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 19
+============================================================
+Usuario: [Diego (2 en común), Elena (1 en común)]
+[OK] Operación completada.
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.
+
+
+Validaciones
+Entradas (cada bloque termina con ENTER):
+8
+
+7
+
+2
+-5
+
+12
+PC1
+PC1
+1
+
+0
+
+Salida:
+8
+
+7
+
+2
+-5
+
+12
+PC1
+PC1
+1
+
+0
+
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 8
+============================================================
+[ERROR] No hay operaciones para deshacer
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 7
+============================================================
+[ERROR] No hay solicitudes pendientes
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 2
+============================================================
+Matricula: [ERROR] Matrícula inválida
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 12
+============================================================
+Origen: Destino: Peso: [ERROR] Conexion invalida o duplicada
+
+Presione ENTER para volver al menú...
+============================================================
+            UNIVERSIDAD TÉCNICA DE AMBATO
+                       SIGAC-UTA
+     Sistema de Gestión Académica y Conectividad
+               Responsable: Kerly Espinoza
+============================================================
+
+M01 | GESTIÓN DE ESTUDIANTES
+  [01] Registrar estudiante
+  [02] Buscar y comparar
+  [03] Modificar estudiante
+  [04] Eliminar estudiante
+  [05] Listar estudiantes
+
+M02 | ATENCIÓN E HISTORIAL
+  [06] Solicitar laboratorio
+  [07] Atender solicitud FIFO
+  [08] Deshacer operación LIFO
+
+M03 | ORGANIZACIÓN ACADÉMICA
+  [09] Mostrar jerarquía
+  [10] Recorridos del ABB
+
+M04 | RED DE LABORATORIOS
+  [11] Registrar equipo
+  [12] Conectar equipos
+  [13] Desconectar equipos
+  [14] Eliminar equipo
+  [15] BFS, DFS y conectividad
+  [16] Mostrar red
+
+M05 | RED SOCIAL ACADÉMICA
+  [17] Registrar usuario
+  [18] Agregar amistad
+  [19] Recomendar contactos
+  [21] Eliminar amistad
+
+M06 | VERIFICACIÓN DEL SISTEMA
+  [20] Ejecutar pruebas integradoras
+
+  [00] Salir del sistema
+============================================================
+Seleccione una opción: 
+============================================================
+RESULTADO | Opción 0
+============================================================
+Gracias por utilizar SIGAC-UTA.

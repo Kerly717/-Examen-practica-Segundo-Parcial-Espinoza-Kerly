@@ -1,0 +1,2 @@
+TOTAL: 74 pruebas aprobadas
+Gracias por utilizar SIGAC-UTA.

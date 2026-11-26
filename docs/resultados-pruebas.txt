@@ -1,0 +1,75 @@
+OK | Inorden | [20, 30, 40, 50, 60, 70, 80] | [20, 30, 40, 50, 60, 70, 80]
+OK | Preorden | [50, 30, 20, 40, 70, 60, 80] | [50, 30, 20, 40, 70, 60, 80]
+OK | Posorden | [20, 40, 30, 60, 80, 70, 50] | [20, 40, 30, 60, 80, 70, 50]
+OK | Eliminar dos hijos | [20, 40, 50, 60, 70, 80] | [20, 40, 50, 60, 70, 80]
+OK | Ausente | true | true
+OK | FIFO 1 | 50 -> PC1 | 50 -> PC1
+OK | FIFO 2 | 70 -> PC2 | 70 -> PC2
+OK | FIFO 3 | 20 -> PC3 | 20 -> PC3
+OK | Cola vacia | Excepcion controlada | No hay solicitudes pendientes
+OK | LIFO 1 | true | true
+OK | LIFO 2 | true | true
+OK | BFS | [PC1, SW1, PC3, SRV1, PC2] | [PC1, SW1, PC3, SRV1, PC2]
+OK | DFS | [PC1, SW1, SRV1, PC2, PC3] | [PC1, SW1, SRV1, PC2, PC3]
+OK | Aislado | [PC4] | [PC4]
+OK | Recomendaciones | [Diego (2 en com?n), Elena (1 en com?n)] | [Diego (2 en com?n), Elena (1 en com?n)]
+OK | Conectividad actualizada | [SRV1, PC2, PC4] | [SRV1, PC2, PC4]
+OK | Aristas entrantes eliminadas | [PC3] | [PC3]
+OK | Duplicado | Excepcion controlada | Nulo o matricula duplicada
+OK | Nulo | Excepcion controlada | Nulo o matricula duplicada
+OK | Matricula inexistente | Excepcion controlada | Matricula inexistente
+OK | Equipo inexistente | Excepcion controlada | Vertice inexistente: X
+OK | Solicitud invalida | Excepcion controlada | Estudiante o equipo inexistente
+OK | Pila vacia | Excepcion controlada | No hay operaciones para deshacer
+OK | ABB vacio | [] | []
+OK | Modificar sincronizado | Nuevo | Nuevo
+OK | Jerarquia sincronizada | true | true
+OK | Deshacer modificacion | Estudiante 50 | Estudiante 50
+OK | Comparacion ABB menor | true | true
+OK | Eliminar hoja | [20, 30, 50] | [20, 30, 50]
+OK | Eliminar un hijo | [20, 50] | [20, 50]
+OK | Eliminar raiz | [20] | [20]
+OK | Eliminar ultimo nodo | [] | []
+OK | ABB inexistente | Excepcion controlada | Matr?cula inexistente
+OK | Recorrido invalido | Excepcion controlada | Recorrido inv?lido
+OK | Matricula negativa | Excepcion controlada | Estudiante invalido
+OK | Nombre nulo | Excepcion controlada | Estudiante invalido
+OK | Equipo duplicado | Excepcion controlada | ID invalido o duplicado
+OK | Equipo nulo | Excepcion controlada | ID invalido o duplicado
+OK | Peso invalido | Excepcion controlada | Conexion invalida o duplicada
+OK | Arista duplicada | Excepcion controlada | Conexion invalida o duplicada
+OK | Arista inexistente | Excepcion controlada | Conexion inexistente
+OK | BFS ciclo | [PC1, SW1, PC3, SRV1, PC2] | [PC1, SW1, PC3, SRV1, PC2]
+OK | DFS ciclo | [PC1, SW1, SRV1, PC2, PC3] | [PC1, SW1, SRV1, PC2, PC3]
+OK | Sin recomendaciones | [] | []
+OK | Excluir amigo directo | [Elena (1 en com?n)] | [Elena (1 en com?n)]
+OK | Empate alfabetico | [Elena (1 en com?n), Fabio (1 en com?n)] | [Elena (1 en com?n), Fabio (1 en com?n)]
+OK | Solicitud cancelada | Solicitud cancelada por referencia eliminada: 50 -> PC1 | Solicitud cancelada por referencia eliminada: 50 -> PC1
+OK | Expansion vector | 99 | 99
+OK | Desplazamiento vector | 1 | 1
+OK | Lista reutilizada | 2 | 2
+OK | Historial inicial limpio | Excepcion controlada | No hay operaciones para deshacer
+OK | Modificar conserva ABB | [50, 30, 20, 40, 70, 60, 80] | [50, 30, 20, 40, 70, 60, 80]
+OK | Modificar conserva lista | [50 - Editado (Software), 30 - Estudiante 30 (Software), 70 - Estudiante 70 (Telecomunicaciones), 20 - Estudiante 20 (Software), 40 - Estudiante 40 (Software), 60 - Estudiante 60 (Telecomunicaciones), 80 - Estudiante 80 (Telecomunicaciones)] | [50 - Editado (Software), 30 - Estudiante 30 (Software), 70 - Estudiante 70 (Telecomunicaciones), 20 - Estudiante 20 (Software), 40 - Estudiante 40 (Software), 60 - Estudiante 60 (Telecomunicaciones), 80 - Estudiante 80 (Telecomunicaciones)]
+OK | Modificar conserva vector | [50 - Editado (Software), 30 - Estudiante 30 (Software), 70 - Estudiante 70 (Telecomunicaciones), 20 - Estudiante 20 (Software), 40 - Estudiante 40 (Software), 60 - Estudiante 60 (Telecomunicaciones), 80 - Estudiante 80 (Telecomunicaciones)] | [50 - Editado (Software), 30 - Estudiante 30 (Software), 70 - Estudiante 70 (Telecomunicaciones), 20 - Estudiante 20 (Software), 40 - Estudiante 40 (Software), 60 - Estudiante 60 (Telecomunicaciones), 80 - Estudiante 80 (Telecomunicaciones)]
+OK | Deshacer conserva ABB | [50, 30, 20, 40, 70, 60, 80] | [50, 30, 20, 40, 70, 60, 80]
+OK | Deshacer conserva lista | [50 - Estudiante 50 (Software), 30 - Estudiante 30 (Software), 70 - Estudiante 70 (Telecomunicaciones), 20 - Estudiante 20 (Software), 40 - Estudiante 40 (Software), 60 - Estudiante 60 (Telecomunicaciones), 80 - Estudiante 80 (Telecomunicaciones)] | [50 - Estudiante 50 (Software), 30 - Estudiante 30 (Software), 70 - Estudiante 70 (Telecomunicaciones), 20 - Estudiante 20 (Software), 40 - Estudiante 40 (Software), 60 - Estudiante 60 (Telecomunicaciones), 80 - Estudiante 80 (Telecomunicaciones)]
+OK | Sucesor preorden | [50, 40, 20, 70, 60, 80] | [50, 40, 20, 70, 60, 80]
+OK | Modificar inexistente | Excepcion controlada | Matr?cula inexistente
+OK | Modificar nulo | Excepcion controlada | Dato nulo
+OK | Recomendar inexistente | Excepcion controlada | Vertice inexistente: X
+OK | Recomendar nulo | Excepcion controlada | Vertice inexistente: null
+OK | Auto conexi?n | Excepcion controlada | Conexion invalida o duplicada
+OK | Conectar inexistente | Excepcion controlada | Vertice inexistente: X
+OK | Amistad inexistente | Excepcion controlada | Vertice inexistente: X
+OK | Solicitud equipo nulo | Excepcion controlada | Estudiante o equipo inexistente
+OK | BFS aislado | [PC4] | [PC4]
+OK | BFS sumidero | [PC2] | [PC2]
+OK | Arista inversa | Excepcion controlada | Conexion inexistente
+OK | Buscar negativo | Excepcion controlada | Matr?cula inv?lida
+OK | Equipo recreado | Solicitud cancelada por referencia eliminada: 20 -> PC2 | Solicitud cancelada por referencia eliminada: 20 -> PC2
+OK | ABB degenerado 20000 | 20000 | 20000
+OK | ABB posorden extremo | 20000 | 20000
+OK | ABB eliminar extremo | 19999 | 19999
+OK | DFS cadena 20000 | 20000 | 20000
+TOTAL: 74 pruebas aprobadas
